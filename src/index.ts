@@ -21,6 +21,7 @@ export * from './components/pagination';
 export * from './components/dock';
 export * from './components/banner';
 export * from './components/toast';
+export * from './components/drawer';
 
 // Export utilities
 export * from './utils';
