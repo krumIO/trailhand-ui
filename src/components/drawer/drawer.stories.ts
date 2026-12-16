@@ -157,7 +157,10 @@ export const NotificationCenter: Story = {
 
     return html`
       <div class="demo" style="padding: 24px;">
-        <trailhand-button @click=${openSibling}>Notifications</trailhand-button>
+        <trailhand-button @click=${openSibling}>
+          <trailhand-icon slot="icon-left" name="bell"></trailhand-icon>
+          Notifications
+        </trailhand-button>
         <trailhand-drawer>
           <div
             slot="header"
