@@ -73,6 +73,9 @@
   --th-color-warning-fill: var(--th-color-light-yellow);
   --th-color-info-fill: var(--th-color-light-blue);
 
+  /* Yellow outline is too light to read as text on the yellow fill */
+  --th-color-warning-text: var(--th-color-dark-yellow);
+
   /* Component-specific variables (mapped to palette) */
   /* Links */
   --th-color-link: var(--th-color-primary);
@@ -217,6 +220,8 @@
   --th-color-success-fill: var(--th-color-dark-green);
   --th-color-warning-fill: var(--th-color-dark-yellow);
   --th-color-info-fill: var(--th-color-dark-blue);
+
+  --th-color-warning-text: var(--th-color-light-yellow);
 
   /* Buttons */
   --th-button-primary-bg: var(--th-color-dark-primary);
