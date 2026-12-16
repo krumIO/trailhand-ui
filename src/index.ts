@@ -20,6 +20,7 @@ export * from './components/loading-spinner';
 export * from './components/pagination';
 export * from './components/dock';
 export * from './components/banner';
+export * from './components/toast';
 
 // Export utilities
 export * from './utils';
