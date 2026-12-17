@@ -144,7 +144,8 @@ export const LongContent: Story = {
 
 /**
  * Roughly what the Epinio notification center will look like: a custom
- * header with a "Mark all read" action and a list of notifications.
+ * header with "Mark all as read" and "Clear all" icon actions and a list of
+ * notifications.
  */
 export const NotificationCenter: Story = {
   parameters: { controls: { disable: true } },
@@ -167,7 +168,10 @@ export const NotificationCenter: Story = {
             style="display: flex; flex: 1; justify-content: space-between; align-items: center;"
           >
             <h2 style="margin: 0; font-size: 20px; font-weight: 500;">Notifications</h2>
-            <a href="#" @click=${(e: Event) => e.preventDefault()}>Mark all read</a>
+            <div style="display: flex; gap: 12px; color: var(--th-color-primary, #0086ff);">
+              <trailhand-icon name="envelopeOpen" title="Mark all as read" aria-label="Mark all as read" role="button"></trailhand-icon>
+              <trailhand-icon name="trash" title="Clear all" aria-label="Clear all" role="button"></trailhand-icon>
+            </div>
           </div>
           <ul style="list-style: none; margin: 0; padding: 0;">
             ${items.map(

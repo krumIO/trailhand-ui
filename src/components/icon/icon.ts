@@ -39,7 +39,9 @@ import {
   faChevronRight,
   faCircle,
   faSquareXmark,
-  faBell
+  faBell,
+  faEnvelopeOpen,
+  faBroom
 } from '@fortawesome/free-solid-svg-icons';
 
 const iconMap = {
@@ -79,7 +81,9 @@ const iconMap = {
   chevronRight: faChevronRight,
   circle: faCircle,
   closeSquare: faSquareXmark,
-  bell: faBell
+  bell: faBell,
+  envelopeOpen: faEnvelopeOpen,
+  broom: faBroom
 };
 
 export const availableIcons = Object.keys(iconMap) as (keyof typeof iconMap)[];
